@@ -1,2 +1,0 @@
-# sora-system-alert
-Fack
